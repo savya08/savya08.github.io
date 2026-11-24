@@ -146,33 +146,74 @@ h3 {
 
 .project {
     display: flex;
-    align-items: center;
-    margin-top: 20px;
+    align-items: flex-start;
+    gap: 22px;
+    margin-top: 0;
+    padding: 22px 0;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.project:last-child {
+    border-bottom: none;
 }
 
 .project-thumbnail {
-    width: 230px;
-    height: 130px;
-    margin-right: 20px;
-    border: 0.4px solid #575656;
+    flex: none;
+    width: 240px;
+    height: 135px;
+    margin-right: 0;
+    object-fit: contain;
+    object-position: center;
+    border: 0;
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow:
+        0 0 0 1px rgba(28, 30, 33, 0.06),
+        0 6px 18px rgba(28, 30, 33, 0.08);
 }
 
 .project-details {
     flex: 1;
+    min-width: 0;
+    padding-top: 2px;
 }
 
 .project-details p {
-    margin: 0px 0;
+    margin: 0;
     font-size: 16px;
+    line-height: 1.45;
+}
+
+.project-details .pub-title + .pub-authors,
+.project-details .pub-authors + .pub-venue {
+    margin-top: 6px;
 }
 
 .pub-title {
     font-weight: bold;
+    line-height: 1.35;
+}
+
+/* Collapse leftover empty title placeholders */
+.project-details > .pub-title:not(:has(a)):not(:has(span)) {
+    display: none;
+}
+
+.pub-title a:hover {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.pub-authors {
+    color: #474646;
+    font-size: 15px !important;
 }
 
 .pub-venue {
     color: #474646;
     font-weight: bold;
+    font-size: 14.5px !important;
+    letter-spacing: 0.01em;
 }
 
 .resume-container {
@@ -454,12 +495,19 @@ footer section {
         flex-direction: column;
         align-items: center;
         text-align: center;
+        gap: 14px;
+        padding: 20px 0;
     }
 
     .project-thumbnail {
         width: 100%;
+        max-width: 320px;
         height: auto;
-        max-width: 300px;
+        aspect-ratio: 16 / 9;
+    }
+
+    .project-details {
+        padding-top: 0;
     }
 
     .footer-columns {

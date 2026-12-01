@@ -39,6 +39,7 @@ header {
 
 #home ul li {
     margin-bottom: 4px;
+    padding-left: 8px;
 }
 
 #home ul li:last-child {
@@ -145,6 +146,7 @@ h3 {
 .collapsible-list li {
     list-style-type: disc;
     line-height: 1.6;
+    padding-left: 8px;
 }
   
 .collapsible-list .date {
@@ -181,7 +183,7 @@ h3 {
 .project {
     display: flex;
     align-items: flex-start;
-    gap: 4px;
+    gap: 8px;
     margin-top: 0;
     padding: 0 0 5pt;
 }
@@ -240,6 +242,7 @@ h3 {
 .doc-list li {
     list-style-type: disc;
     line-height: 1.6;
+    padding-left: 8px;
 }
 
 a {

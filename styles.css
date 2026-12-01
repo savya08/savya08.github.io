@@ -1,3 +1,7 @@
+html {
+    scrollbar-gutter: stable;
+}
+
 body {
     font-family: Optima, sans-serif;
     margin: 0;
@@ -11,11 +15,11 @@ body {
     align-items: flex-start;
     justify-content: flex-start;
     gap: 30px;
-    max-width: 800px;
+    max-width: 840px;
     margin: 0 auto;
     padding: 20px 20px 8px;
     text-align: left;
-    box-sizing: content-box;
+    box-sizing: border-box;
 }
 
 #home p {
@@ -295,11 +299,12 @@ nav a {
 }
 
 main {
-    max-width: 800px;
+    max-width: 840px;
     margin: 20px auto;
     padding: 20px;
     background-color: #ffffff;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0);
+    box-sizing: border-box;
 }
 
 h2 {
@@ -347,8 +352,9 @@ footer section {
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
     padding: 20px;
-    max-width: 1000px;
+    max-width: 100%;
     margin: 0 auto;
+    box-sizing: border-box;
 }
 
 .grid-item {

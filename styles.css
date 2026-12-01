@@ -5,10 +5,17 @@ body {
     background-color: #ffffff;
 }
 
-header {
-    margin-top: 100px;
-    text-align: center;
-    padding: 30px;
+.site-header {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px 20px 8px;
+    text-align: left;
+    box-sizing: content-box;
 }
 
 #home p {
@@ -47,8 +54,9 @@ header {
 }
 
 .profile-details {
-    text-align: center;
-    margin-top: 90px;
+    text-align: left;
+    margin-top: 2px;
+    min-width: 0;
 }
 
 .profile-details h2 {
@@ -58,46 +66,50 @@ header {
     font-weight: 250;
 }
 
-.profile-details p {
-    margin: 0;
-    font-size: 18px;
-    color: #474646;
+.profile-affiliation {
+    margin: 4px 0 0;
+    color: #5c5b5b;
     font-family: Optima, sans-serif;
 }
 
-.cover-photo-container {
-    position: relative;
-    height: 300px;
+.profile-email {
+    margin: 4px 0 0;
+    font-family: Optima, sans-serif;
 }
 
-.cover-photo {
-    height: 80%;
-    background-image: url("figures/cover.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+.profile-email a {
+    color: rgb(0, 124, 213);
+}
+
+.profile-picture-wrap {
+    flex: none;
+    width: 145px;
+    height: 145px;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid rgba(28, 30, 33, 0.12);
+    box-shadow:
+        0 0 0 1px #ffffff,
+        0 1px 2px rgba(28, 30, 33, 0.06),
+        0 8px 20px rgba(28, 30, 33, 0.1);
 }
 
 .profile-picture {
-    position: absolute;
-    bottom: -20px;
-    left: 50%;
-    width: 200px;
-    height: 200px;
-    border-radius: 50%;
-    border: 3px double #474646;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
-    transform: translateX(-50%);
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    transform: scale(1.18);
+    transform-origin: center top;
 }
 
 .social-links-container {
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
-    margin-top: 10px;
-    margin-bottom: 10px;
-    z-index: 10;
-    position: relative;
+    margin-top: 12px;
+    margin-bottom: 0;
 }
 
 .social-links {
@@ -254,7 +266,7 @@ a {
 nav {
     color: #ffffff;
     text-align: center;
-    padding-top: 130px;
+    padding-top: 12px;
     background-color: transparent;
 }
 
@@ -471,40 +483,38 @@ footer section {
         gap: 10px;
     }
 
-    .cover-photo-container {
-        height: 220px;
-    }
-
-    .cover-photo {
-        height: 220px;
-    }
-
-    .profile-picture {
-        width: 120px;
-        height: 120px;
-        bottom: -30px;
-    }
-
-    .profile-details {
-        margin-top: 40px;
-    }
-
-    .profile-details {
-        position: relative;
-        z-index: 10;
-        margin-top: 50px;
+    .site-header {
+        flex-direction: column;
+        align-items: center;
         text-align: center;
+        gap: 12px;
+        padding: 16px 16px 4px;
+    }
 
+    .profile-picture-wrap {
+        width: 100px;
+        height: 100px;
+    }
+
+    .profile-details {
+        text-align: center;
     }
 
     .profile-details h2 {
         font-size: 22px;
     }
 
-    .profile-details p {
+    .profile-affiliation {
+        margin-top: 4px;
+    }
 
-        font-size: 14px;
+    .social-links-container {
+        justify-content: center;
         margin-top: 10px;
+    }
+
+    nav {
+        padding-top: 8px;
     }
 
     body {

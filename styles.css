@@ -15,6 +15,28 @@ header {
     text-align: justify;
 }
 
+#home .job-market {
+    margin-top: 3em;
+    padding: 0.9em 1.05em;
+    background: linear-gradient(90deg, rgba(26, 71, 138, 0.12), rgba(26, 71, 138, 0.04));
+    border-left: 3px solid #1a478a;
+    color: #1a478a;
+    font-style: normal;
+    font-weight: 600;
+    text-align: left;
+    letter-spacing: 0.01em;
+}
+
+#home .job-market a {
+    color: #1a478a;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+#home .job-market a:hover {
+    color: rgb(0, 124, 213);
+}
+
 #home ul li {
     margin-bottom: 4px;
 }
@@ -144,54 +166,57 @@ h3 {
     cursor: pointer;
 }
 
+.pub-section {
+    margin-top: 18px;
+}
+
+.pub-section:first-of-type {
+    margin-top: 8px;
+}
+
+.pub-section > p:first-child {
+    margin: 0 0 6pt;
+}
+
 .project {
     display: flex;
     align-items: flex-start;
-    gap: 22px;
+    gap: 4px;
     margin-top: 0;
-    padding: 22px 0;
-    border-bottom: 1px solid #e8e8e8;
+    padding: 0 0 5pt;
 }
 
-.project:last-child {
-    border-bottom: none;
-}
-
-.project-thumbnail {
+.pub-index {
     flex: none;
-    width: 240px;
-    height: 135px;
-    margin-right: 0;
-    object-fit: contain;
-    object-position: center;
-    border: 0;
-    border-radius: 10px;
-    background: #ffffff;
-    box-shadow:
-        0 0 0 1px rgba(28, 30, 33, 0.06),
-        0 6px 18px rgba(28, 30, 33, 0.08);
+    min-width: 2em;
+    color: #474646;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.3;
+    padding-top: 0;
 }
 
 .project-details {
     flex: 1;
     min-width: 0;
-    padding-top: 2px;
 }
 
 .project-details p {
     margin: 0;
     font-size: 16px;
-    line-height: 1.45;
+    line-height: 1.35;
 }
 
-.project-details .pub-title + .pub-authors,
+.project-details .pub-title + .pub-authors {
+    margin-top: 2px;
+}
+
 .project-details .pub-authors + .pub-venue {
-    margin-top: 6px;
+    margin-top: 1px;
 }
 
 .pub-title {
-    font-weight: bold;
-    line-height: 1.35;
+    font-weight: 500;
+    line-height: 1.3;
 }
 
 /* Collapse leftover empty title placeholders */
@@ -204,20 +229,18 @@ h3 {
     text-underline-offset: 2px;
 }
 
-.pub-authors {
-    color: #474646;
-    font-size: 15px !important;
-}
-
 .pub-venue {
-    color: #474646;
-    font-weight: bold;
-    font-size: 14.5px !important;
     letter-spacing: 0.01em;
 }
 
-.resume-container {
-    text-align: center;
+.doc-list {
+    margin: 8px 0 0;
+    padding-left: 20px;
+}
+
+.doc-list li {
+    list-style-type: disc;
+    line-height: 1.6;
 }
 
 a {
@@ -297,6 +320,12 @@ footer {
 footer section {
     padding-left: 75px;
     background-color: #ffffff;
+}
+
+.exp-heading {
+    display: block;
+    font-size: 1.07em;
+    margin-bottom: 5pt;
 }
 
 .grid-container {
@@ -492,22 +521,11 @@ footer section {
     }
 
     .project {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        gap: 14px;
-        padding: 20px 0;
+        padding: 0 0 5pt;
     }
 
-    .project-thumbnail {
-        width: 100%;
-        max-width: 320px;
-        height: auto;
-        aspect-ratio: 16 / 9;
-    }
-
-    .project-details {
-        padding-top: 0;
+    .pub-section > p:first-child {
+        margin-bottom: 6pt;
     }
 
     .footer-columns {

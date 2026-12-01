@@ -1,48 +1,76 @@
-function showTab(tabName) {
+const tabAliases = {
+    publications: "research",
+    experience: "experiences",
+    cv: "documents",
+};
+
+const tabHashes = {
+    research: "publications",
+    experiences: "experience",
+    documents: "documents",
+    news: "news",
+    home: "home",
+};
+
+function resolveTabName(name) {
+    return tabAliases[name] || name;
+}
+
+function showTab(tabName, updateHash = true) {
+    tabName = resolveTabName(tabName);
+
     const tabContents = document.getElementsByClassName("tab-content");
     for (let i = 0; i < tabContents.length; i++) {
         tabContents[i].style.display = "none";
     }
-  
+
     const tabToShow = document.getElementById(tabName);
-    if (tabToShow) {
-        tabToShow.style.display = "block";
-  
-        // Remove 'active' class from all tabs
-        const tabs = document.getElementsByClassName("tab");
-        for (let i = 0; i < tabs.length; i++) {
-            tabs[i].classList.remove("active");
-        }
-    
-        // Add 'active' class to the clicked tab
-        const clickedTab = document.querySelector(`[onclick="showTab('${tabName}')"]`);
-        if (clickedTab) {
-            clickedTab.classList.add("active");
-        }
+    if (!tabToShow) {
+        return;
+    }
+
+    tabToShow.style.display = "block";
+
+    const tabs = document.getElementsByClassName("tab");
+    for (let i = 0; i < tabs.length; i++) {
+        tabs[i].classList.remove("active");
+    }
+
+    const clickedTab = document.querySelector(`[onclick*="showTab('${tabName}')"]`);
+    if (clickedTab) {
+        clickedTab.classList.add("active");
+    }
+
+    if (updateHash) {
+        history.replaceState(null, "", "#" + (tabHashes[tabName] || tabName));
     }
 }
 
-// Set the initial active tab here
-const initialActiveTab = "home";
-showTab(initialActiveTab);
+function tabFromHash() {
+    const raw = location.hash.replace(/^#/, "");
+    const tabName = resolveTabName(raw);
+    return document.getElementById(tabName) ? tabName : "home";
+}
 
-// Get the "Read More" link and all list items
-const readMoreLink = document.getElementById('read-more');
-const listItems = document.querySelectorAll('.collapsible-list li');
+showTab(tabFromHash(), true);
 
-
-document.getElementById("read-more").addEventListener("click", function(e) {
-    e.preventDefault(); // Prevent the default action of the link
-    var hiddenItems = document.querySelectorAll(".hidden");
-    
-    // Check if any item is currently visible
-    var isExpanded = hiddenItems[0].style.display === "list-item";
-    
-    // Toggle visibility of hidden items
-    hiddenItems.forEach(function(item) {
-        item.style.display = isExpanded ? "none" : "list-item";
-    });
-
-    // Change the text of the link after click
-    document.getElementById("read-more").textContent = isExpanded ? "Read More" : "Show Less";
+window.addEventListener("hashchange", function () {
+    showTab(tabFromHash(), false);
 });
+
+const readMoreLink = document.getElementById("read-more");
+if (readMoreLink) {
+    readMoreLink.addEventListener("click", function (e) {
+        e.preventDefault();
+        var hiddenItems = document.querySelectorAll(".hidden");
+        if (!hiddenItems.length) {
+            return;
+        }
+
+        var isExpanded = hiddenItems[0].style.display === "list-item";
+        hiddenItems.forEach(function (item) {
+            item.style.display = isExpanded ? "none" : "list-item";
+        });
+        readMoreLink.textContent = isExpanded ? "Read More" : "Show Less";
+    });
+}

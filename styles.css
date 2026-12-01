@@ -18,9 +18,9 @@ header {
 #home .job-market {
     margin-top: 3em;
     padding: 0.9em 1.05em;
-    background: linear-gradient(90deg, rgba(26, 71, 138, 0.12), rgba(26, 71, 138, 0.04));
+    background: #eef4fb;
     border-left: 3px solid #1a478a;
-    color: #1a478a;
+    color: #1c1e21;
     font-style: normal;
     font-weight: 600;
     text-align: left;
@@ -28,13 +28,13 @@ header {
 }
 
 #home .job-market a {
-    color: #1a478a;
+    color: rgb(0, 124, 213);
     text-decoration: underline;
     text-underline-offset: 2px;
 }
 
 #home .job-market a:hover {
-    color: rgb(0, 124, 213);
+    color: #1a478a;
 }
 
 #home ul li {
@@ -202,7 +202,6 @@ h3 {
 
 .project-details p {
     margin: 0;
-    font-size: 16px;
     line-height: 1.35;
 }
 

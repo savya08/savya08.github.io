@@ -26,28 +26,6 @@ body {
     text-align: justify;
 }
 
-#home .job-market {
-    margin-top: 3em;
-    padding: 0.9em 1.05em;
-    background: #eef4fb;
-    border-left: 3px solid #1a478a;
-    color: #1c1e21;
-    font-style: normal;
-    font-weight: 600;
-    text-align: left;
-    letter-spacing: 0.01em;
-}
-
-#home .job-market a {
-    color: rgb(0, 124, 213);
-    text-decoration: underline;
-    text-underline-offset: 2px;
-}
-
-#home .job-market a:hover {
-    color: #1a478a;
-}
-
 #home ul li {
     margin-bottom: 4px;
     padding-left: 8px;

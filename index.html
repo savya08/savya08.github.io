@@ -7,9 +7,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="author" content="Savya Khosla" />
+    <meta name="description" content="Ph.D. candidate at UIUC working on making AI scale cheaply: continuous perception, days-long visual memory, and prediction.">
     <meta name="keywords" content="Savya Khosla, Resume, Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, Multimodal Learning, Active Learning, Data Structures, Algorithms" />
     <meta name="robots" content="index" />
     <meta name="revisit-after" content="14 days" />
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://savya08.github.io/">
+    <meta property="og:title" content="Savya Khosla | Ph.D. Candidate, UIUC">
+    <meta property="og:description" content="Making AI scale cheaply: continuous perception, days-long visual memory, and prediction.">
+    <meta property="og:image" content="https://savya08.github.io/figures/og.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Savya Khosla | Ph.D. Candidate, UIUC">
+    <meta name="twitter:description" content="Making AI scale cheaply: continuous perception, days-long visual memory, and prediction.">
+    <meta name="twitter:image" content="https://savya08.github.io/figures/og.png">
 
     <title>Savya Khosla</title>
     <link rel="stylesheet" href="styles.css">
@@ -91,24 +103,23 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
 
             <p>
                 I have conducted research at
-                <span class="brand brand-ai2">Ai2</span>,
-                <span class="brand brand-meta">Meta</span>,
-                <span class="brand brand-adobe">Adobe</span>,
-                <span class="brand brand-google" aria-label="Google"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span>,
-                <span class="brand brand-mila">Mila</span>, and
-                <span class="brand brand-nus">NUS</span>.
+                <a href="https://allenai.org/" target="_blank" rel="noopener noreferrer">Ai2</a>,
+                <a href="https://www.meta.com/" target="_blank" rel="noopener noreferrer">Meta</a>,
+                <a href="https://research.adobe.com/" target="_blank" rel="noopener noreferrer">Adobe</a>,
+                <a href="https://www.google.com/" target="_blank" rel="noopener noreferrer">Google</a>,
+                <a href="https://mila.quebec/" target="_blank" rel="noopener noreferrer">Mila</a>, and
+                <a href="https://nus.edu.sg/" target="_blank" rel="noopener noreferrer">NUS</a>.
                 I received my M.S. in Computer Science from <a href="https://illinois.edu/" target="_blank" rel="noopener noreferrer">UIUC</a>
                 and my B.Tech. in Computer Engineering from <a href="https://dtu.ac.in/" target="_blank" rel="noopener noreferrer">DTU</a>.
             </p>
 
-            <br><br>
             <div class="hl" aria-label="Research highlights">
                 <h2 class="hl-heading">
                     Research Highlights
                     <a class="hl-all" href="#publications" onclick="showTab('research'); return false;">All publications →</a>
                 </h2>
                 <p class="hl-lede">
-                    A recent thread of my work shows that using regions instead of patches as the visual unit substantially cuts inference cost and latency, while matching or improving performance across understanding and generation.
+                    Two recent threads of my work: (1) replacing patches with regions as the visual representation unit, which substantially cuts inference cost and latency while matching or improving performance across understanding and generation; and (2) stress-testing and improving temporal grounding in video-language models.
                 </p>
                 <button class="hl-arrow hl-prev" type="button" aria-label="Scroll highlights left">‹</button>
                 <button class="hl-arrow hl-next" type="button" aria-label="Scroll highlights right">›</button>
@@ -116,7 +127,7 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                     <div class="hl-track">
                         <div class="hl-set">
                             <a class="hl-card" href="https://rengen2026.github.io/" target="_blank" rel="noopener noreferrer">
-                                <div class="hl-thumb"><img src="figures/rengen_thumbnail.gif" alt=""></div>
+                                <div class="hl-thumb"><video autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="figures/rengen_thumbnail.webm" type="video/webm"><source src="figures/rengen_thumbnail.mp4" type="video/mp4"></video></div>
                                 <div class="hl-body">
                                     <span class="hl-name">RenGen</span>
                                     <span class="hl-venue">arXiv 2026</span>
@@ -124,7 +135,7 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                                 </div>
                             </a>
                             <a class="hl-card" href="https://arxiv.org/abs/2611.29146" target="_blank" rel="noopener noreferrer">
-                                <div class="hl-thumb"><img src="figures/rvlm_thumbnail.gif" alt=""></div>
+                                <div class="hl-thumb"><video autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="figures/rvlm_thumbnail.webm" type="video/webm"><source src="figures/rvlm_thumbnail.mp4" type="video/mp4"></video></div>
                                 <div class="hl-body">
                                     <span class="hl-name">RVLM</span>
                                     <span class="hl-venue">arXiv 2026</span>
@@ -132,7 +143,7 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                                 </div>
                             </a>
                             <a class="hl-card" href="https://text-aligned-ren.github.io/" target="_blank" rel="noopener noreferrer">
-                                <div class="hl-thumb"><img src="figures/tren_thumbnail.webp" alt=""></div>
+                                <div class="hl-thumb"><video autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="figures/tren_thumbnail.webm" type="video/webm"><source src="figures/tren_thumbnail.mp4" type="video/mp4"></video></div>
                                 <div class="hl-body">
                                     <span class="hl-name">T-REN</span>
                                     <span class="hl-venue">ECCV 2026</span>
@@ -140,7 +151,7 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                                 </div>
                             </a>
                             <a class="hl-card" href="https://arxiv.org/abs/2609.00505" target="_blank" rel="noopener noreferrer">
-                                <div class="hl-thumb"><img src="figures/vitalx_thumbnail.webp" alt=""></div>
+                                <div class="hl-thumb"><video autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="figures/vitalx_thumbnail.webm" type="video/webm"><source src="figures/vitalx_thumbnail.mp4" type="video/mp4"></video></div>
                                 <div class="hl-body">
                                     <span class="hl-name">ViTAL-X</span>
                                     <span class="hl-venue">ECCV 2026</span>
@@ -148,15 +159,15 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                                 </div>
                             </a>
                             <a class="hl-card" href="https://arxiv.org/pdf/2602.11244" target="_blank" rel="noopener noreferrer">
-                                <div class="hl-thumb"><img src="figures/reveal_thumbnail.gif" alt=""></div>
+                                <div class="hl-thumb"><video autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="figures/reveal_thumbnail.webm" type="video/webm"><source src="figures/reveal_thumbnail.mp4" type="video/mp4"></video></div>
                                 <div class="hl-body">
                                     <span class="hl-name">REVEAL</span>
                                     <span class="hl-venue">ICML-W 2026</span>
-                                    <span class="hl-desc">Most VidLMs fall <span class="hl-impact">below chance</span> on probes humans solve at <span class="hl-impact">78–100%</span>.</span>
+                                    <span class="hl-desc">Most VidLMs fall below chance on probes humans solve at 78–100%.</span>
                                 </div>
                             </a>
                             <a class="hl-card" href="https://region-encoder.github.io/" target="_blank" rel="noopener noreferrer">
-                                <div class="hl-thumb"><img src="figures/ren_thumbnail.gif" alt=""></div>
+                                <div class="hl-thumb"><video autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="figures/ren_thumbnail.webm" type="video/webm"><source src="figures/ren_thumbnail.mp4" type="video/mp4"></video></div>
                                 <div class="hl-body">
                                     <span class="hl-name">REN</span>
                                     <span class="hl-venue">NeurIPS 2025</span>
@@ -164,7 +175,7 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                                 </div>
                             </a>
                             <a class="hl-card" href="https://re-locate.github.io/" target="_blank" rel="noopener noreferrer">
-                                <div class="hl-thumb"><img src="figures/relocate_thumbnail.gif" alt=""></div>
+                                <div class="hl-thumb"><video autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="figures/relocate_thumbnail.webm" type="video/webm"><source src="figures/relocate_thumbnail.mp4" type="video/mp4"></video></div>
                                 <div class="hl-body">
                                     <span class="hl-name">RELOCATE</span>
                                     <span class="hl-venue">CVPR 2025</span>
@@ -293,7 +304,7 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                     <div class="description">
                         <li> Initiated the development of <a href="https://economictimes.indiatimes.com/tech/technology/google-aims-to-help-researchers-startups-better-understand-indian-languages/articleshow/79773091.cms" target="_blank">MuRIL</a>, 
                         a BERT-based multilingual language model for 17 Indian languages and their transliterated versions. </li>
-                        <li> Achieved a 10.42% F1 improvement in sentiment analysis and a 9.87% in named entity recognition for Indian languages. </li>
+                        <li> Achieved a 10.42% F1 improvement in sentiment analysis and 9.87% in named entity recognition for Indian languages. </li>
                     </div>
                 </div>
             </div>

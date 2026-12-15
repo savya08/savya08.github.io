@@ -92,6 +92,13 @@ if (readMoreLink) {
         Array.prototype.forEach.call(set.querySelectorAll(".hl-card"), function (card) {
             sets[1].appendChild(card.cloneNode(true));
         });
+        Array.prototype.forEach.call(sets[1].querySelectorAll("video"), function (video) {
+            video.muted = true;
+            var play = video.play();
+            if (play && play.catch) {
+                play.catch(function () {});
+            }
+        });
     }
 
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -106,19 +113,28 @@ if (readMoreLink) {
     }
 
     var NORMAL = 38;
-    var HOVER = 8;
+    var HOVER = 0;
     var x = 0;
     var speed = NORMAL;
     var target = NORMAL;
     var last = null;
     var hovering = false;
+    var touching = false;
     var dragging = false;
     var idleTimer = null;
     var pendingShift = 0;
     var moved = 0;
 
+    function stepSize() {
+        var cards = set.querySelectorAll(".hl-card");
+        if (cards.length >= 2) {
+            return cards[1].offsetLeft - cards[0].offsetLeft;
+        }
+        return cards[0] ? cards[0].offsetWidth + 12 : STEP;
+    }
+
     function wantSpeed() {
-        return dragging ? 0 : hovering ? HOVER : NORMAL;
+        return dragging || touching || hovering ? HOVER : NORMAL;
     }
 
     function userActive() {
@@ -142,7 +158,7 @@ if (readMoreLink) {
     }
 
     function nudge(dir) {
-        pendingShift += dir * STEP;
+        pendingShift += dir * stepSize();
         userActive();
     }
 
@@ -209,9 +225,13 @@ if (readMoreLink) {
         }
         pressed = true;
         dragging = false;
+        touching = true;
         moved = 0;
         startX = e.clientX;
         startPos = x;
+        target = 0;
+        clearTimeout(idleTimer);
+        idleTimer = null;
     });
 
     viewport.addEventListener("pointermove", function (e) {
@@ -235,24 +255,24 @@ if (readMoreLink) {
         wrap();
     });
 
-    function endDrag(e) {
+    function endPress(e) {
         if (!pressed) {
             return;
         }
         pressed = false;
-        if (!dragging) {
-            return;
+        touching = false;
+        if (dragging) {
+            dragging = false;
+            viewport.classList.remove("is-dragging");
+            try {
+                viewport.releasePointerCapture(e.pointerId);
+            } catch (err) {}
         }
-        dragging = false;
-        viewport.classList.remove("is-dragging");
-        try {
-            viewport.releasePointerCapture(e.pointerId);
-        } catch (err) {}
         userActive();
     }
 
-    viewport.addEventListener("pointerup", endDrag);
-    viewport.addEventListener("pointercancel", endDrag);
+    viewport.addEventListener("pointerup", endPress);
+    viewport.addEventListener("pointercancel", endPress);
     viewport.addEventListener(
         "click",
         function (e) {

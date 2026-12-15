@@ -701,7 +701,7 @@ footer section {
 
     nav li {
         display: block;
-        margin: 10px 0;
+        margin: 6px 0 14px;
     }
 
     .grid-container {
@@ -749,7 +749,11 @@ footer section {
 
     .tab {
         font-size: 14px;
-        padding: 10px;
+        padding: 8px 10px 10px;
+    }
+
+    .tab.active {
+        padding-bottom: 8px;
     }
 
     #darkModeToggle {

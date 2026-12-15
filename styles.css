@@ -49,7 +49,7 @@ body {
 
 .hl {
     position: relative;
-    margin: 1.75em 0 0.5em;
+    margin: 3.25em 0 0.5em;
 }
 
 .hl-heading {
@@ -756,7 +756,7 @@ footer section {
     }
 
     .hl {
-        margin-top: 1em;
+        margin-top: 2.35em;
     }
 
     .hl-heading {

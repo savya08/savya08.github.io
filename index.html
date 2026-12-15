@@ -33,66 +33,150 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
 />
 
 <body>
-    <header class="site-header">
-        <div class="profile-picture-wrap">
-            <img src="figures/savya.jpg" alt="Profile Picture" class="profile-picture">
-        </div>
-        <div class="profile-details">
-            <h2>Savya Khosla</h2>
-            <p class="profile-affiliation">Ph.D. Student, University of Illinois Urbana-Champaign</p>
-            <p class="profile-email"><a href="mailto:savyak2@illinois.edu">savyak2@illinois.edu</a></p>
-            <div class="social-links-container">
-                <div class="social-links">
-                    <a href="https://scholar.google.com/citations?user=c0ZJ6IgAAAAJ&hl=en" target="_blank">
-                        <i class="ai ai-google-scholar"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/savyakhosla/" target="_blank">
-                        <i class="fa-brands fa-linkedin-in"></i>
-                    </a>
-                    <a href="https://github.com/savya08" target="_blank">
-                        <i class="fa-brands fa-github"></i>
-                    </a>
-                    <a href="https://twitter.com/savyakhosla" target="_blank">
-                        <i class="fa-brands fa-x-twitter"></i>
-                    </a>
-                    <a href="CV.pdf">
-                        <i class="fas fa-file-alt"></i>
-                    </a>
+    <div class="site-top">
+        <header class="site-header">
+            <div class="profile-picture-wrap">
+                <img src="figures/savya.jpg" alt="Profile Picture" class="profile-picture">
+            </div>
+            <div class="profile-details">
+                <h2>Savya Khosla</h2>
+                <p class="profile-affiliation">Ph.D. Candidate, UIUC</p>
+                <p class="profile-email"><a href="mailto:savyak2@illinois.edu">savyak2@illinois.edu</a></p>
+                <div class="social-links-container">
+                    <div class="social-links">
+                        <a href="https://scholar.google.com/citations?user=c0ZJ6IgAAAAJ&hl=en" target="_blank">
+                            <i class="ai ai-google-scholar"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/savyakhosla/" target="_blank">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/savya08" target="_blank">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://twitter.com/savyakhosla" target="_blank">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="Savya_Khosla_CV.pdf" target="_blank" rel="noopener noreferrer">
+                            <i class="fas fa-file-alt"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
-        </div>
-    </header>
+        </header>
 
-    <nav>
-        <ul>
-            <li><a href="#home" class="tab active" onclick="showTab('home'); return false;">Home</a></li>
-            <li><a href="#publications" class="tab" onclick="showTab('research'); return false;">Publications</a></li>
-            <li><a href="#experience" class="tab" onclick="showTab('experiences'); return false;">Experience</a></li>
-            <li><a href="#news" class="tab" onclick="showTab('news'); return false;">News</a></li>
-            <li><a href="#documents" class="tab" onclick="showTab('documents'); return false;">Documents</a></li>
-        </ul>
-    </nav>
+        <nav>
+            <ul>
+                <li><a href="#home" class="tab active" onclick="showTab('home'); return false;">Home</a></li>
+                <li><a href="#publications" class="tab" onclick="showTab('research'); return false;">Publications</a></li>
+                <li><a href="#experience" class="tab" onclick="showTab('experiences'); return false;">Experience</a></li>
+                <li><a href="#news" class="tab" onclick="showTab('news'); return false;">News</a></li>
+                <li><a href="#documents" class="tab" onclick="showTab('documents'); return false;">Documents</a></li>
+            </ul>
+        </nav>
+    </div>
 
     <main>
         <section id="home" class="tab-content">
             <p>
-                I am a third-year Ph.D. student at the University of Illinois Urbana-Champaign, 
-                advised by <a href="https://dhoiem.cs.illinois.edu/" target="_blank">Prof. Derek Hoiem</a> 
-                and <a href="https://www.alexander-schwing.de/" target="_blank">Prof. Alex Schwing</a>. 
-                My research interests include:
+                I am a final-year Ph.D. candidate at <a href="https://illinois.edu/" target="_blank" rel="noopener noreferrer">UIUC</a>,
+                advised by <a href="https://dhoiem.cs.illinois.edu/" target="_blank">Derek Hoiem</a>
+                and <a href="https://www.alexander-schwing.de/" target="_blank">Alex Schwing</a>. 
+                My research aims to make AI scale cheaply, enabling models that
                 <ul>
-                    <li><b>Representation Learning:</b> Creating efficient and scalable visual representations that can substitute traditional patch-based encoding.</li>
-                    <li><b>Long-Form Video Understanding:</b> Enabling fine-grained retrieval and understanding from long videos (e.g., episodic memory).</li>
-                    <li><b>Unified Modeling:</b> Developing memory-augmented models that jointly understand, generate, and predict how visual scenes evolve.</li>
+                    <li><b>Perceive continuously.</b> Process the world as an unbroken, high-resolution stream.</li>
+                    <li><b>Remember for days.</b> Build compact and searchable visual memories that span days.</li>
+                    <li><b>Anticipate what comes next.</b> Generate scenes and forecast how they change.</li>
                 </ul>
             </p>
-            
+
             <p>
-                Previously, I completed my Masters in Computer Science at UIUC and my Bachelors in Computer 
-                Engineering at Delhi Technological University.
-                If you are interested in collaborating or would like to discuss research, reach out to me at
-                <a href="mailto:savyak2@illinois.edu">savyak2@illinois.edu</a>.
+                I have conducted research at
+                <span class="brand brand-ai2">Ai2</span>,
+                <span class="brand brand-meta">Meta</span>,
+                <span class="brand brand-adobe">Adobe</span>,
+                <span class="brand brand-google" aria-label="Google"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span>,
+                <span class="brand brand-mila">Mila</span>, and
+                <span class="brand brand-nus">NUS</span>.
+                I received my M.S. in Computer Science from <a href="https://illinois.edu/" target="_blank" rel="noopener noreferrer">UIUC</a>
+                and my B.Tech. in Computer Engineering from <a href="https://dtu.ac.in/" target="_blank" rel="noopener noreferrer">DTU</a>.
             </p>
+
+            <br><br>
+            <div class="hl" aria-label="Research highlights">
+                <h2 class="hl-heading">
+                    Research Highlights
+                    <a class="hl-all" href="#publications" onclick="showTab('research'); return false;">All publications →</a>
+                </h2>
+                <p class="hl-lede">
+                    A recent thread of my work shows that using regions instead of patches as the visual unit substantially cuts inference cost and latency, while matching or improving performance across understanding and generation.
+                </p>
+                <button class="hl-arrow hl-prev" type="button" aria-label="Scroll highlights left">‹</button>
+                <button class="hl-arrow hl-next" type="button" aria-label="Scroll highlights right">›</button>
+                <div class="hl-viewport" tabindex="0" aria-label="Research highlights, scrollable">
+                    <div class="hl-track">
+                        <div class="hl-set">
+                            <a class="hl-card" href="https://rengen2026.github.io/" target="_blank" rel="noopener noreferrer">
+                                <div class="hl-thumb"><img src="figures/rengen_thumbnail.gif" alt=""></div>
+                                <div class="hl-body">
+                                    <span class="hl-name">RenGen</span>
+                                    <span class="hl-venue">arXiv 2026</span>
+                                    <span class="hl-desc">Matches strong patch-based generators at <span class="hl-impact">2.5× lower latency</span>.</span>
+                                </div>
+                            </a>
+                            <a class="hl-card" href="https://arxiv.org/abs/2611.29146" target="_blank" rel="noopener noreferrer">
+                                <div class="hl-thumb"><img src="figures/rvlm_thumbnail.gif" alt=""></div>
+                                <div class="hl-body">
+                                    <span class="hl-name">RVLM</span>
+                                    <span class="hl-venue">arXiv 2026</span>
+                                    <span class="hl-desc"><span class="hl-impact">21.5% fewer tokens</span> and up to <span class="hl-impact">35.9% higher throughput</span>.</span>
+                                </div>
+                            </a>
+                            <a class="hl-card" href="https://text-aligned-ren.github.io/" target="_blank" rel="noopener noreferrer">
+                                <div class="hl-thumb"><img src="figures/tren_thumbnail.webp" alt=""></div>
+                                <div class="hl-body">
+                                    <span class="hl-name">T-REN</span>
+                                    <span class="hl-venue">ECCV 2026</span>
+                                    <span class="hl-desc"><span class="hl-impact">200× fewer tokens</span> for few-minute long videos while improving performance.</span>
+                                </div>
+                            </a>
+                            <a class="hl-card" href="https://arxiv.org/abs/2609.00505" target="_blank" rel="noopener noreferrer">
+                                <div class="hl-thumb"><img src="figures/vitalx_thumbnail.webp" alt=""></div>
+                                <div class="hl-body">
+                                    <span class="hl-name">ViTAL-X</span>
+                                    <span class="hl-venue">ECCV 2026</span>
+                                    <span class="hl-desc">A <span class="hl-impact">0.4B</span> model that outperforms a <span class="hl-impact">7B</span> model trained with <span class="hl-impact">600× more data</span>.</span>
+                                </div>
+                            </a>
+                            <a class="hl-card" href="https://arxiv.org/pdf/2602.11244" target="_blank" rel="noopener noreferrer">
+                                <div class="hl-thumb"><img src="figures/reveal_thumbnail.gif" alt=""></div>
+                                <div class="hl-body">
+                                    <span class="hl-name">REVEAL</span>
+                                    <span class="hl-venue">ICML-W 2026</span>
+                                    <span class="hl-desc">Most VidLMs fall <span class="hl-impact">below chance</span> on probes humans solve at <span class="hl-impact">78–100%</span>.</span>
+                                </div>
+                            </a>
+                            <a class="hl-card" href="https://region-encoder.github.io/" target="_blank" rel="noopener noreferrer">
+                                <div class="hl-thumb"><img src="figures/ren_thumbnail.gif" alt=""></div>
+                                <div class="hl-body">
+                                    <span class="hl-name">REN</span>
+                                    <span class="hl-venue">NeurIPS 2025</span>
+                                    <span class="hl-desc"><span class="hl-impact">25× fewer tokens</span> than patch encoders; <span class="hl-impact">60× faster</span> than SAM-based region encoders.</span>
+                                </div>
+                            </a>
+                            <a class="hl-card" href="https://re-locate.github.io/" target="_blank" rel="noopener noreferrer">
+                                <div class="hl-thumb"><img src="figures/relocate_thumbnail.gif" alt=""></div>
+                                <div class="hl-body">
+                                    <span class="hl-name">RELOCATE</span>
+                                    <span class="hl-venue">CVPR 2025</span>
+                                    <span class="hl-desc"><span class="hl-impact">49% relative gain</span> over prior SotA on Ego4D episodic memory localization.</span>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="hl-set" aria-hidden="true"></div>
+                    </div>
+                </div>
+            </div>
+
         </section>
 
         <section id="news" class="tab-content">
@@ -111,11 +195,11 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                 <li class="show"><span class="date">[May 2025]</span> Started as a research intern at Meta.</li>
                 <li class="show"><span class="date">[May 2025]</span> <a href="https://arxiv.org/abs/2501.08648" target="_blank">MAGNET</a> got accepted at ACL 2025.</li>
                 <li class="show"><span class="date">[Feb 2025]</span> <a href="https://arxiv.org/abs/2412.01826" target="_blank">RELOCATE</a> got accepted at CVPR 2025.</li>
-                <li class="show"><span class="date">[May 2024]</span> Started as a research intern at Adobe Research.</li>
-                <li class="show"><span class="date">[Feb 2024]</span> <a href="https://unified-io-2.allenai.org/" target="_blank">Unified-IO 2</a> got accepted at CVPR 2024.</li>
-                <li class="show"><span class="date">[May 2023]</span> Started as a research intern at the Allen Institute for AI.</li>
-              </ul>              
-            <!-- <a href="#" id="read-more">Read More</a> -->
+                <li class="hidden"><span class="date">[May 2024]</span> Started as a research intern at Adobe Research.</li>
+                <li class="hidden"><span class="date">[Feb 2024]</span> <a href="https://unified-io-2.allenai.org/" target="_blank">Unified-IO 2</a> got accepted at CVPR 2024.</li>
+                <li class="hidden"><span class="date">[May 2023]</span> Started as a research intern at the Allen Institute for AI.</li>
+              </ul>
+            <a href="#" id="read-more">Show more</a>
         </section>
 
         <section id="experiences" class="tab-content" style="display: none;">
@@ -152,7 +236,7 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                     <p><b>Adobe Research</b></p>
                     <p>May 2024 - Aug 2024</p>
                     <div class="description">
-                        <li> Developed <a href="https://magnet-gen.github.io/MAGNET/" target="_blank">MAGNET</a> a method to simultaneously enhance LLMs with generative and representation 
+                        <li> Developed <a href="https://magnet-gen.github.io/MAGNET/" target="_blank">MAGNET</a>, a method to simultaneously enhance LLMs with generative and representation 
                         learning capabilities. </li>
                         <li> The enhanced LLMs can perform open-ended generation, text 
                         infilling, and token-level and sentence-level representation learning. </li>
@@ -174,7 +258,7 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                     <p><b>National University of Singapore</b></p>
                     <p>Apr 2022 - Aug 2022</p>
                     <div class="description">
-                        <li> Developed robust <a href="https://arxiv.org/pdf/2211.00928" target="_blank">active learning algorithm for handling heteroskedastic noise</a>, 
+                        <li> Developed a robust <a href="https://arxiv.org/pdf/2211.00928" target="_blank">active learning algorithm for handling heteroskedastic noise</a>, 
                         resulting in 10% accuracy boost over baselines. </li>
                         <li> Demonstrated 15% accuracy improvement in other state-of-the-art algorithms by incorporating a simple 
                         self-supervised approach. </li>
@@ -208,7 +292,7 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                     <p>May 2020 - Jul 2020</p>
                     <div class="description">
                         <li> Initiated the development of <a href="https://economictimes.indiatimes.com/tech/technology/google-aims-to-help-researchers-startups-better-understand-indian-languages/articleshow/79773091.cms" target="_blank">MuRIL</a>, 
-                        a BERT-based multilingual language model for 17 Indian dialects and their transliterated versions. </li>
+                        a BERT-based multilingual language model for 17 Indian languages and their transliterated versions. </li>
                         <li> Achieved a 10.42% F1 improvement in sentiment analysis and a 9.87% in named entity recognition for Indian languages. </li>
                     </div>
                 </div>
@@ -216,30 +300,44 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
             <br><br>
             <p>
                 <b class="exp-heading">Teaching/Mentoring</b>
-                I have mentored many undergraduate students, and have also worked as a teaching assistant responsible for teaching labs, 
-                conducting office hours, and grading tests.
+                Mentees:
+                <a href="https://www.linkedin.com/in/riyabhattac/" target="_blank" rel="noopener noreferrer">Riya Bhattacharjee</a> (CS STARS);
+                <a href="https://www.linkedin.com/in/akash-danda/" target="_blank" rel="noopener noreferrer">Akash Danda</a>
+                and
+                <a href="https://www.linkedin.com/in/mihir-tandon-uiuc/" target="_blank" rel="noopener noreferrer">Mihir Tandon</a> (URSA, Best Overall Project);
+                <a href="https://www.linkedin.com/in/aryan-chadha/" target="_blank" rel="noopener noreferrer">Aryan Chadha</a> (ECCV 2026);
+                <a href="#" onclick="return false;">Joshua Lo</a> (paper in prep);
+                <a href="https://www.linkedin.com/in/trevahok/" target="_blank" rel="noopener noreferrer">Vignesh Srinivasakumar</a> (ICML-W 2026);
+                <a href="https://www.linkedin.com/in/akinsakalli/" target="_blank" rel="noopener noreferrer">Akin Tuna Sakalli</a> (paper under review);
+                <a href="https://www.linkedin.com/in/barnettlee/" target="_blank" rel="noopener noreferrer">Barnett Lee</a> (NeurIPS 2025).
             </p>
             <div class="grid-container">
                 <div class="grid-item">
                     <img src="figures/csstars.png" alt="CS STARS Logo">
                     <p><b>CS Student Ambassadors/Research Scholars</b></p>
                     <p>Fall 2026</p>
+                    <div class="description">
+                        Mentoring <a href="https://www.linkedin.com/in/riyabhattac/" target="_blank" rel="noopener noreferrer">Riya Bhattacharjee</a> on extending region encoders to real-world, on-device video streaming applications, such as episodic memory search.
+                    </div>
                 </div>
                 <div class="grid-item">
                     <img src="figures/uiuc.png" alt="UIUC Logo">
-                    <p><b>CS 441: Applied Machine Learning</b></p>
+                    <p><b>CS 441: Applied Machine<br>Learning</b></p>
                     <p>Fall 2026</p>
+                    <div class="description">
+                        Held office hours and graded assignments and projects, mentored final-project teams, and helped students connect course methods to their project goals.
+                    </div>
                 </div>
                 <div class="grid-item">
                     <img src="figures/ursa.png" alt="URSA Logo">
                     <p><b>Undergraduate Research in Scientific Advancement</b></p>
                     <p>Fall 2025</p>
                     <div class="description">
-                        <li> Mentored 2 sophomores (<a href="https://www.linkedin.com/in/akash-danda/" target="_blank">Akash Danda</a> and 
-                        <a href="https://www.linkedin.com/in/mihir-tandon-uiuc/" target="_blank">Mihir Tandon</a>) in a semester-long research project on 
+                        <li> Mentored <a href="https://www.linkedin.com/in/akash-danda/" target="_blank">Akash Danda</a> and
+                        <a href="https://www.linkedin.com/in/mihir-tandon-uiuc/" target="_blank">Mihir Tandon</a> in a semester-long research project on
                         improving object localization in long episodic video memories. </li>
-                        <li> Achieved 60% localization success rate while improving the scalability to process 8 minute long videos . </li>
-                        <li> The project won the <a href="https://www.linkedin.com/feed/update/urn:li:activity:7412213062906249217/" target="_blank">best overall award</a> 
+                        <li> Achieved 60% localization success rate while improving the scalability to process 8-minute-long videos. </li>
+                        <li> The project won the <a href="https://www.linkedin.com/feed/update/urn:li:activity:7412213062906249217/" target="_blank">best overall award</a>
                         for the Fall 2025 URSA cohort. </li>
                     </div>
                 </div>
@@ -247,11 +345,17 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                     <img src="figures/uiuc.png" alt="UIUC Logo">
                     <p><b>CS 445: Computational Photography</b></p>
                     <p>Fall 2023</p>
+                    <div class="description">
+                        Held office hours and graded course assignments and projects, mentored teams on their final projects, and supported students through labs and project debugging.
+                    </div>
                 </div>
                 <div class="grid-item">
                     <img src="figures/uiuc.png" alt="UIUC Logo">
                     <p><b>CS 225: Data Structures and Algorithms</b></p>
                     <p>Fall 2022 and Spring 2023</p>
+                    <div class="description">
+                        Selected as lead lab TA and led a lab of 150+ students in Spring 2023, held office hours open to the course’s 1,000+ students, and mentored 11 teams on their final projects.
+                    </div>
                 </div>
             </div>
 
@@ -304,10 +408,12 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                     <span class="pub-index">[1]</span>
                     <div class="project-details">
                         <p class="pub-title">
-                            <a href="https://rengen2026.github.io/" target="_blank">RenGen: Generating Images with as Many Tokens as the Scene Needs</a> 
+                            <a href="https://allenai.org/blog/molmo3" target="_blank">Molmo 3: Unifying Visual Grounding and 3D Understanding in a Fully Open Vision-Language Model</a>
                         </p>
                         <p class="pub-authors">
-                            <u>Savya Khosla</u>, Jay Mahajan, Akin Tuna Sakalli, Derek Hoiem, David Forsyth, and Alex Schwing
+                            Chris Dongjoo Kim*, Sangho Lee*, Christopher Clark*, Heeseung Yun, Jaehyeon Son, Suhwan Choi, Yeonseok Jung, Taira Anderson,
+                            Sangkyu Lee, Weikai Huang, <u>Savya Khosla</u>, Yue Yang, Vincent Shao, Jaemin Cho, Rohun Tripathi, Zhongzheng Ren,
+                            Jae Sung Park, Winson Han, Zsolt Kira, Gunhee Kim, Ranjay Krishna, Noah Smith
                         </p>
                         <p class="pub-venue">
                             Under review, 2026
@@ -319,10 +425,10 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                     <span class="pub-index">[2]</span>
                     <div class="project-details">
                         <p class="pub-title">
-                            <a href="https://arxiv.org/abs/2611.29146" target="_blank">RVLM: Fewer Tokens, Better Resolution Scaling, Fine-Grained Spatial Grounding</a> 
+                            <a href="https://rengen2026.github.io/" target="_blank">RenGen: Generating Images with as Many Tokens as the Scene Needs</a> 
                         </p>
                         <p class="pub-authors">
-                            <u>Savya Khosla</u>, Chris Dongjoo Kim, Alex Schwing, Derek Hoiem, Christopher Clark, and Sangho Lee
+                            <u>Savya Khosla</u>, Jay Mahajan, Akin Tuna Sakalli, Derek Hoiem, David Forsyth, Alex Schwing
                         </p>
                         <p class="pub-venue">
                             Under review, 2026
@@ -334,13 +440,13 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                     <span class="pub-index">[3]</span>
                     <div class="project-details">
                         <p class="pub-title">
-                            <a href="https://arxiv.org/abs/2609.12078" target="_blank">Feature Recovery for Object Understanding After Irreversible Fire Damage</a> 
+                            <a href="https://arxiv.org/abs/2611.29146" target="_blank">RVLM: Fewer Tokens, Better Resolution Scaling, Fine-Grained Spatial Grounding</a> 
                         </p>
                         <p class="pub-authors">
-                            Aditi Tiwari, Sofia Stoica, <u>Savya Khosla</u>, David Forsyth, and Heng Ji
+                            <u>Savya Khosla</u>, Chris Dongjoo Kim, Alex Schwing, Derek Hoiem, Christopher Clark, Sangho Lee
                         </p>
                         <p class="pub-venue">
-                            NeurIPS, 2026
+                            Under review, 2026
                         </p>
                     </div>
                 </div>
@@ -349,13 +455,13 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                     <span class="pub-index">[4]</span>
                     <div class="project-details">
                         <p class="pub-title">
-                            <a href="https://text-aligned-ren.github.io/" target="_blank">T-REN: Learning Text-Aligned Region Tokens Improves Dense Vision-Language Alignment and Scalability</a> 
+                            <a href="https://arxiv.org/abs/2609.12078" target="_blank">Feature Recovery for Object Understanding After Irreversible Fire Damage</a> 
                         </p>
                         <p class="pub-authors">
-                            <u>Savya Khosla</u>, Sethuraman T V, Aryan Chadha, Alexander Schwing, and Derek Hoiem
+                            Aditi Tiwari, Sofia Stoica, <u>Savya Khosla</u>, David Forsyth, Heng Ji
                         </p>
                         <p class="pub-venue">
-                            ECCV, 2026
+                            NeurIPS, 2026
                         </p>
                     </div>
                 </div>
@@ -364,10 +470,10 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                     <span class="pub-index">[5]</span>
                     <div class="project-details">
                         <p class="pub-title">
-                            <a href="https://arxiv.org/abs/2609.00505" target="_blank">ViTAL-X: Video-Text Alignment with Cross-Modal Temporal Edits</a> 
+                            <a href="https://text-aligned-ren.github.io/" target="_blank">T-REN: Learning Text-Aligned Region Tokens Improves Dense Vision-Language Alignment and Scalability</a> 
                         </p>
                         <p class="pub-authors">
-                            Sethuraman T V, <u>Savya Khosla</u>, Onkar Kishor Susladkar, Aditi Tiwari, Seoung Wug Oh, Kushal Kafle, Joon-Young Lee, Derek Hoiem, and Simon Jenni
+                            <u>Savya Khosla</u>, Sethuraman T V, Aryan Chadha, Alex Schwing, Derek Hoiem
                         </p>
                         <p class="pub-venue">
                             ECCV, 2026
@@ -379,14 +485,13 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                     <span class="pub-index">[6]</span>
                     <div class="project-details">
                         <p class="pub-title">
-                            <a href="https://arxiv.org/pdf/2602.11244" target="_blank">Stress Tests REVEAL Fragile Temporal and Visual Grounding in Video-Language Models</a> 
+                            <a href="https://arxiv.org/abs/2609.00505" target="_blank">ViTAL-X: Video-Text Alignment with Cross-Modal Temporal Edits</a> 
                         </p>
                         <p class="pub-authors">
-                            Sethuraman T V, <u>Savya Khosla</u>, Aditi Tiwari, Vidya Ganesh, Rakshana Jayaprakash, Aditya Jain, Vignesh Srinivasakumar, Onkar Kishor Susladkar, Joey Wang, 
-                            Srinidhi Sunkara, Aditya Shanmugham, Abbaas Alif Mohamed Nishar, Rakesh Vaideeswaran, Simon Jenni, and Derek Hoiem
+                            Sethuraman T V, <u>Savya Khosla</u>, Onkar Kishor Susladkar, Aditi Tiwari, Seoung Wug Oh, Kushal Kafle, Joon-Young Lee, Derek Hoiem, Simon Jenni
                         </p>
                         <p class="pub-venue">
-                            ICML Workshop, 2026
+                            ECCV, 2026
                         </p>
                     </div>
                 </div>
@@ -395,13 +500,29 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                     <span class="pub-index">[7]</span>
                     <div class="project-details">
                         <p class="pub-title">
+                            <a href="https://arxiv.org/pdf/2602.11244" target="_blank">Stress Tests REVEAL Fragile Temporal and Visual Grounding in Video-Language Models</a> 
+                        </p>
+                        <p class="pub-authors">
+                            Sethuraman T V, <u>Savya Khosla</u>, Aditi Tiwari, Vidya Ganesh, Rakshana Jayaprakash, Aditya Jain, Vignesh Srinivasakumar, Onkar Kishor Susladkar, Joey Wang, 
+                            Srinidhi Sunkara, Aditya Shanmugham, Abbaas Alif Mohamed Nishar, Rakesh Vaideeswaran, Simon Jenni, Derek Hoiem
+                        </p>
+                        <p class="pub-venue">
+                            ICML Workshop, 2026
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project">
+                    <span class="pub-index">[8]</span>
+                    <div class="project-details">
+                        <p class="pub-title">
                             <a href="https://sethuramanio.github.io/tool_augmented_music_understanding/" target="_blank">Derivation Depth Exposes Reasoning Failures in Tool-Augmented Music Analysis</a> 
                         </p>
                         <p class="pub-authors">
-                            Rupali Rajesh*, Sethuraman T V*, <u>Savya Khosla</u>, Srinidhi Sunkara, Aditya Shanmugham, Rohan Maheshwari, and Derek Hoiem
+                            Rupali Rajesh*, Sethuraman T V*, <u>Savya Khosla</u>, Srinidhi Sunkara, Aditya Shanmugham, Rohan Maheshwari, Derek Hoiem
                         </p>
                         <p class="pub-venue">
-                            ArXiv, 2026
+                            arXiv, 2026
                         </p>
                     </div>
                 </div>
@@ -414,13 +535,13 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                 </p>
 
                 <div class="project">
-                    <span class="pub-index">[8]</span>
+                    <span class="pub-index">[9]</span>
                     <div class="project-details">
                         <p class="pub-title">
                             <a href="https://region-encoder.github.io/" target="_blank">REN: Fast and Efficient Region Encodings from Patch-Based Image Encoders</a> 
                         </p>
                         <p class="pub-authors">
-                            <u>Savya Khosla</u>, Sethuraman T V, Barnett Lee, Alexander Schwing, and Derek Hoiem
+                            <u>Savya Khosla</u>, Sethuraman T V, Barnett Lee, Alex Schwing, Derek Hoiem
                         </p>
                         <p class="pub-venue">
                             NeurIPS, 2025
@@ -429,13 +550,13 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                 </div>
 
                 <div class="project">
-                    <span class="pub-index">[9]</span>
+                    <span class="pub-index">[10]</span>
                     <div class="project-details">
                         <p class="pub-title">
                             <a href="https://re-locate.github.io/" target="_blank">RELOCATE: A Simple Training-Free Baseline for Visual Query Localization Using Region-Based Representations</a> 
                         </p>
                         <p class="pub-authors">
-                            <u>Savya Khosla</u>, Sethuraman T V, Alexander Schwing, and Derek Hoiem
+                            <u>Savya Khosla</u>, Sethuraman T V, Alex Schwing, Derek Hoiem
                         </p>
                         <p class="pub-venue">
                             CVPR, 2025
@@ -444,13 +565,13 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                 </div>
 
                 <div class="project">
-                    <span class="pub-index">[10]</span>
+                    <span class="pub-index">[11]</span>
                     <div class="project-details">
                         <p class="pub-title">
                             <a href="https://magnet-gen.github.io/MAGNET/" target="_blank">MAGNET: Augmenting Generative Decoders with Representation Learning and Infilling Capabilities</a> 
                         </p>
                         <p class="pub-authors">
-                            <u>Savya Khosla</u>, Aditi Tiwari, Kushal Kafle, Simon Jenni, Handong Zhao, John Collomosse, and Jing Shi
+                            <u>Savya Khosla</u>, Aditi Tiwari, Kushal Kafle, Simon Jenni, Handong Zhao, John Collomosse, Jing Shi
                         </p>
                         <p class="pub-venue">
                             ACL, 2025
@@ -459,16 +580,16 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                 </div>
 
                 <div class="project">
-                    <span class="pub-index">[11]</span>
+                    <span class="pub-index">[12]</span>
                     <div class="project-details">
                         <p class="pub-title">
                             <a href="https://video-frame-encoder.github.io/vid-frame-encoder/" target="_blank">FRAME: Pre-Training Video Feature Representations via Anticipation and Memory</a> 
                         </p>
                         <p class="pub-authors">
-                            Sethuraman TV, <u>Savya Khosla</u>, Vignesh Srinivasakumar, Jiahui Huang, Seoung Wug Oh, Simon Jenni, Derek Hoiem, Joon-Young Lee
+                            Sethuraman T V, <u>Savya Khosla</u>, Vignesh Srinivasakumar, Jiahui Huang, Seoung Wug Oh, Simon Jenni, Derek Hoiem, Joon-Young Lee
                         </p>
                         <p class="pub-venue">
-                            ArXiv, 2025
+                            arXiv, 2025
                         </p>
                     </div>
                 </div>
@@ -481,14 +602,13 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                 </p>
 
                 <div class="project">
-                    <span class="pub-index">[12]</span>
+                    <span class="pub-index">[13]</span>
                     <div class="project-details">
                         <p class="pub-title">
                             <a href="https://unified-io-2.allenai.org/" target="_blank">Unified-IO 2: Scaling Autoregressive Multimodal Model with Vision, Language, Audio, and Action</a> 
                         </p>
                         <p class="pub-authors">
-                            Jiasen Lu*, Christopher Clark*, Sangho Lee*, Zichen Zhang*, <u>Savya Khosla</u>, Ryan Marten, Derek Hoiem, and 
-                            Aniruddha Kembhavi
+                            Jiasen Lu*, Christopher Clark*, Sangho Lee*, Zichen Zhang*, <u>Savya Khosla</u>, Ryan Marten, Derek Hoiem, Aniruddha Kembhavi
                         </p>
                         <p class="pub-venue">
                             CVPR, 2024
@@ -504,14 +624,13 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                 </p>
 
                 <div class="project">
-                    <span class="pub-index">[13]</span>
+                    <span class="pub-index">[14]</span>
                     <div class="project-details">
                         <p class="pub-title">
                             <a href="https://ebooks.iospress.nl/doi/10.3233/FAIA230402" target="_blank">Understanding and Improving Neural Active Learning on Heteroskedastic Distributions</a> 
                         </p>
                         <p class="pub-authors">
-                            <u>Savya Khosla</u>, Chew Kin Whye, Jordan T. Ash, Cyril Zhang, Kenji Kawaguchi, 
-                            and Alex Lamb
+                            <u>Savya Khosla</u>, Chew Kin Whye, Jordan T. Ash, Cyril Zhang, Kenji Kawaguchi, Alex Lamb
                         </p>
                         <p class="pub-venue">
                             ECAI, 2023
@@ -520,16 +639,16 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                 </div>
 
                 <div class="project">
-                    <span class="pub-index">[14]</span>
+                    <span class="pub-index">[15]</span>
                     <div class="project-details">
                         <p class="pub-title">
                             <a href="https://arxiv.org/abs/2312.06141" target="_blank">Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications</a> 
                         </p>
                         <p class="pub-authors">
-                            <u>Savya Khosla</u>*, Zhen Zhu*, and Yifie He*
+                            <u>Savya Khosla</u>*, Zhen Zhu*, Yifei He*
                         </p>
                         <p class="pub-venue">
-                            ArXiv, 2023
+                            arXiv, 2023
                         </p>
                     </div>
                 </div>
@@ -542,14 +661,14 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                 </p>
 
                 <div class="project">
-                    <span class="pub-index">[15]</span>
+                    <span class="pub-index">[16]</span>
                     <div class="project-details">
                         <p class="pub-title">
                             <a href="https://www.sciencedirect.com/science/article/pii/S0893608022002684" target="_blank">Interpolated Adversarial Training: Achieving Robust Neural Networks without Sacrificing too much Accuracy</a> 
                         </p>
                         <p class="pub-authors">
                             Alex Lamb, Vikas Verma, Kenji Kawaguchi, Alexander Matyasko, 
-                            <u>Savya Khosla</u>, Juho Kannala, and Yoshua Bengio
+                            <u>Savya Khosla</u>, Juho Kannala, Yoshua Bengio
                         </p>
                         <p class="pub-venue">
                             Neural Networks, 2022
@@ -558,13 +677,13 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                 </div>
 
                 <div class="project">
-                    <span class="pub-index">[16]</span>
+                    <span class="pub-index">[17]</span>
                     <div class="project-details">
                         <p class="pub-title">
                             <a href="https://link.springer.com/article/10.1007/s11042-022-12615-7" target="_blank">S-DCNN: Stacked Deep Convolutional Neural Networks for Malware Classification</a> 
                         </p>
                         <p class="pub-authors">
-                            Anil Singh Parihar, Shashank Kumar, and <u>Savya Khosla</u>
+                            Anil Singh Parihar, Shashank Kumar, <u>Savya Khosla</u>
                         </p>
                         <p class="pub-venue">
                             MTAP, 2022
@@ -580,13 +699,13 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                 </p>
 
                 <div class="project">
-                    <span class="pub-index">[17]</span>
+                    <span class="pub-index">[18]</span>
                     <div class="project-details">
                         <p class="pub-title">
                             <a href="https://ieeexplore.ieee.org/document/9498570" target="_blank">AE-DCNN: Autoencoder Enhanced Deep Convolutional Neural Network For Malware Classification</a>
                         </p>
                         <p class="pub-authors">
-                            Shashank Kumar*, <u>Savya Khosla</u>*, Shivangi Meena, and Anil Singh Parihar
+                            Shashank Kumar*, <u>Savya Khosla</u>*, Shivangi Meena, Anil Singh Parihar
                         </p>
                         <p class="pub-venue">
                             ConIT, 2021
@@ -595,7 +714,7 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                 </div>
 
                 <div class="project">
-                    <span class="pub-index">[18]</span>
+                    <span class="pub-index">[19]</span>
                     <div class="project-details">
                         <p class="pub-title">
                             <a href="https://arxiv.org/abs/2103.10730" target="_blank">MuRIL: Multilingual Representations for Indian Languages</a> 
@@ -604,10 +723,10 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                             Simran Khanuja, Diksha Bansal*, Sarvesh Mehtani*, 
                             <u>Savya Khosla</u>*, Atreyee Dey, Balaji Gopalan, Dilip Kumar Margam, 
                             Pooja Aggarwal, Rajiv Teja Nagipogu, Shachi Dave, Shruti Gupta, 
-                            Subhash Chandra Bose Gali, Vish Subramanian, and Partha Talukdar
+                            Subhash Chandra Bose Gali, Vish Subramanian, Partha Talukdar
                         </p>
                         <p class="pub-venue">
-                            ArXiv, 2021<br>
+                            arXiv, 2021<br>
                             Media Coverage: 
                             <a href="https://economictimes.indiatimes.com/tech/technology/google-aims-to-help-researchers-startups-better-understand-indian-languages/articleshow/79773091.cms" target="_blank">Economic Times</a>, 
                             <a href="https://www.newindianexpress.com/opinions/2020/dec/24/making-use-of-the-language-landscape-diversity-2240471.html" target="_blank">Indian Express</a>, 
@@ -617,13 +736,13 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
                 </div>
 
                 <div class="project">
-                    <span class="pub-index">[19]</span>
+                    <span class="pub-index">[20]</span>
                     <div class="project-details">
                         <p class="pub-title">
                             <a href="https://openreview.net/forum?id=6Mfsc-BYp2d" target="_blank">Catastrophic Failures of Neural Active Learning on Heteroskedastic Distributions</a> 
                         </p>
                         <p class="pub-authors">
-                            <u>Savya Khosla</u>, Alex Lamb, Jordan T. Ash, Cyril Zhang, and Kenji Kawaguchi
+                            <u>Savya Khosla</u>, Alex Lamb, Jordan T. Ash, Cyril Zhang, Kenji Kawaguchi
                         </p>
                         <p class="pub-venue">
                             NeurIPS Workshop, 2021
@@ -636,17 +755,17 @@ href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10
 
         <section id="documents" class="tab-content" style="display: none;">
             <p>
-                I am seeking research positions in academia and industry for 2027. Application materials are linked below.
+                I will graduate in May 2027 and am seeking research positions starting summer or fall 2027.
             </p>
             <ul class="doc-list">
                 <li>
-                    <a href="CV.pdf" download>Curriculum Vitae</a>
+                    <a href="Savya_Khosla_CV.pdf" target="_blank" rel="noopener noreferrer">Curriculum Vitae</a>
                 </li>
                 <li>
-                    <a href="Research%20Statement.pdf" download>Research Statement</a>
+                    <a href="Savya_Khosla_Research_Statement.pdf" target="_blank" rel="noopener noreferrer">Research Statement</a>
                 </li>
                 <li>
-                    <a href="Teaching%20Statement.pdf" download>Teaching Statement</a>
+                    <a href="Savya_Khosla_Teaching_Statement.pdf" target="_blank" rel="noopener noreferrer">Teaching Statement</a>
                 </li>
             </ul>
         </section>
